@@ -1,0 +1,14 @@
+# Core Computer Vision & Math
+opencv-python>=4.8.0
+mediapipe<0.10.20
+numpy>=1.24.0
+
+# Star Defender & Air Harp (Rendering + Procedural Audio)
+pygame>=2.5.0
+
+# Air Mouse Pro (OS Control)
+pyautogui>=0.9.54
+
+# Optional: Air Mouse Pro (Sound Clap & Voice Commands)
+sounddevice>=0.4.6
+SpeechRecognition>=3.10.0
